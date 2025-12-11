@@ -1,0 +1,29 @@
+// Birden fazla mixin kullanarak responsive tasarım yapmak yerine, tek bir mixin yapısına dışarıdan verilecek farklı değerlere göre responsive tasarım yapacağız.
+
+@mixin respond($breakpoint) {
+  // Eğer $breakpoint 'sm' ise 540px ve üzeri için stil uygula
+  @if $breakpoint ==sm {
+    @media (min-width: 540px) {
+      @content;
+    }
+  }
+  // Eğer $breakpoint 'md' ise 768px ve üzeri için stil uygula
+  @if $breakpoint ==md {
+    @media (min-width: 768px) {
+      @content;
+    }
+  }
+  // Eğer $breakpoint 'lg' ise 824px ve üzeri için stil uygula
+  @if $breakpoint ==lg {
+    @media (min-width: 824px) {
+      @content;
+    }
+  }
+
+  // Eğer $breakpoint 'xl' ise 1024px ve üzeri için stil uygula
+  @if $breakpoint ==xl {
+    @media (min-width: 1024px) {
+      @content;
+    }
+  }
+}
