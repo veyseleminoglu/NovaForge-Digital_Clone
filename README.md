@@ -2,6 +2,10 @@
 
 This is a simple and modern portfolio website built with HTML, SCSS, and JavaScript.
 
+## Demo
+
+![Kayıt 2025-12-11 104916](https://github.com/user-attachments/assets/56f3bdef-6637-4a0f-aa7e-94e6e34cba2b)
+
 ## Features
 
 - Responsive design for all devices
@@ -29,35 +33,5 @@ This is a simple and modern portfolio website built with HTML, SCSS, and JavaScr
    sass styles/style.scss styles/style.css
    ```
 
-4. Open `index.html` in your browser to see the website.
 
-## Demo
 
-Add a GIF here to show the website:
-
-![Demo GIF](assets/demo.gif)
-
-## Project Structure
-
-```text
-index.html
-main.js
-styles/
-  style.scss
-  style.css
-  _variables.scss
-  _reset.scss
-  _header.scss
-  _hero.scss
-  _service.scss
-  _portfolio.scss
-assets/
-  demo.gif
-  hero.png
-  about.png
-  portfolio.jpg
-```
-
-## License
-
-MIT
